@@ -1,0 +1,1402 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Tamim Al Shahid | AI Community Leader, Builder & Strategist</title>
+<meta name="description" content="Official Brand Future portfolio of Tamim Al Shahid — Dhaka City Lead at Build Club, Marketing Undergraduate at University of Dhaka, Event Leader, Athlete & Creator." />
+
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+
+<style>
+:root {
+--bg-primary: #060911;
+--bg-secondary: #0c1220;
+--bg-card: rgba(17, 25, 42, 0.72);
+--bg-card-hover: rgba(24, 35, 58, 0.9);
+--border-subtle: rgba(148, 163, 184, 0.14);
+--border-highlight: rgba(56, 189, 248, 0.45);
+--text-main: #f1f5f9;
+--text-muted: #94a3b8;
+--accent-cyan: #38bdf8;
+--accent-amber: #f59e0b;
+--accent-indigo: #818cf8;
+--gradient-brand: linear-gradient(135deg, #38bdf8 0%, #818cf8 55%, #f59e0b 100%);
+--max-w: 1180px;
+}
+
+* {
+box-sizing: border-box;
+margin: 0;
+padding: 0;
+}
+
+body {
+font-family: 'Plus Jakarta Sans', sans-serif;
+background-color: var(--bg-primary);
+color: var(--text-main);
+line-height: 1.65;
+overflow-x: hidden;
+background-image:
+radial-gradient(circle at 12% 8%, rgba(56, 189, 248, 0.10), transparent 34%),
+radial-gradient(circle at 88% 22%, rgba(245, 158, 11, 0.08), transparent 32%),
+radial-gradient(circle at 50% 78%, rgba(129, 140, 248, 0.08), transparent 40%);
+}
+
+h1, h2, h3, h4, .font-display {
+font-family: 'Space Grotesk', sans-serif;
+letter-spacing: -0.02em;
+}
+
+.font-mono {
+font-family: 'JetBrains Mono', monospace;
+}
+
+a {
+color: inherit;
+text-decoration: none;
+}
+
+img {
+max-width: 100%;
+display: block;
+}
+
+.container {
+max-width: var(--max-w);
+margin: 0 auto;
+padding: 0 1.25rem;
+}
+
+/* Subtle System Grid Overlay */
+.grid-bg {
+position: fixed;
+inset: 0;
+pointer-events: none;
+background-size: 48px 48px;
+background-image:
+linear-gradient(to right, rgba(255, 255, 255, 0.018) 1px, transparent 1px),
+linear-gradient(to bottom, rgba(255, 255, 255, 0.018) 1px, transparent 1px);
+z-index: 0;
+}
+
+main, header, footer {
+position: relative;
+z-index: 1;
+}
+
+/* Navigation */
+header {
+position: sticky;
+top: 0;
+z-index: 50;
+backdrop-filter: blur(16px);
+-webkit-backdrop-filter: blur(16px);
+background: rgba(6, 9, 17, 0.82);
+border-bottom: 1px solid var(--border-subtle);
+}
+
+.nav-bar {
+display: flex;
+align-items: center;
+justify-content: space-between;
+height: 72px;
+}
+
+.brand-logo {
+display: flex;
+align-items: center;
+gap: 0.65rem;
+font-weight: 700;
+font-size: 1.15rem;
+}
+
+.brand-dot {
+width: 10px;
+height: 10px;
+border-radius: 50%;
+background: var(--gradient-brand);
+box-shadow: 0 0 14px rgba(56, 189, 248, 0.8);
+}
+
+.nav-links {
+display: flex;
+align-items: center;
+gap: 1.65rem;
+font-size: 0.92rem;
+color: var(--text-muted);
+}
+
+.nav-links a:hover {
+color: var(--text-main);
+}
+
+.nav-cta {
+padding: 0.55rem 1.1rem;
+border-radius: 999px;
+background: rgba(56, 189, 248, 0.12);
+border: 1px solid rgba(56, 189, 248, 0.35);
+color: var(--accent-cyan) !important;
+font-weight: 600;
+transition: all 0.25s ease;
+}
+
+.nav-cta:hover {
+background: var(--accent-cyan);
+color: #04101d !important;
+}
+
+.menu-toggle {
+display: none;
+background: transparent;
+border: 1px solid var(--border-subtle);
+color: var(--text-main);
+padding: 0.45rem 0.7rem;
+border-radius: 8px;
+font-size: 1.1rem;
+cursor: pointer;
+}
+
+/* Section Utilities */
+section {
+padding: 5.5rem 0;
+border-bottom: 1px solid rgba(148, 163, 184, 0.08);
+}
+
+.section-tag {
+display: inline-flex;
+align-items: center;
+gap: 0.5rem;
+font-family: 'JetBrains Mono', monospace;
+font-size: 0.78rem;
+text-transform: uppercase;
+letter-spacing: 0.1em;
+color: var(--accent-cyan);
+background: rgba(56, 189, 248, 0.09);
+border: 1px solid rgba(56, 189, 248, 0.24);
+padding: 0.35rem 0.85rem;
+border-radius: 999px;
+margin-bottom: 1rem;
+}
+
+.section-title {
+font-size: clamp(1.9rem, 3.6vw, 2.75rem);
+line-height: 1.18;
+margin-bottom: 1rem;
+}
+
+.section-subtitle {
+color: var(--text-muted);
+max-width: 680px;
+font-size: 1.04rem;
+margin-bottom: 3rem;
+}
+
+.gradient-text {
+background: var(--gradient-brand);
+-webkit-background-clip: text;
+-webkit-text-fill-color: transparent;
+}
+
+/* Hero Section */
+.hero {
+padding: 4.5rem 0 5.5rem;
+}
+
+.hero-grid {
+display: grid;
+grid-template-columns: 1.2fr 0.8fr;
+gap: 3.2rem;
+align-items: center;
+}
+
+.status-pill {
+display: inline-flex;
+align-items: center;
+gap: 0.55rem;
+padding: 0.4rem 0.95rem;
+border-radius: 999px;
+background: rgba(245, 158, 11, 0.1);
+border: 1px solid rgba(245, 158, 11, 0.3);
+color: #fbbf24;
+font-size: 0.82rem;
+font-weight: 600;
+margin-bottom: 1.35rem;
+}
+
+.hero h1 {
+font-size: clamp(2.35rem, 4.8vw, 3.85rem);
+line-height: 1.1;
+margin-bottom: 1.3rem;
+}
+
+.hero-lead {
+font-size: 1.08rem;
+color: var(--text-muted);
+margin-bottom: 1.75rem;
+max-width: 610px;
+}
+
+.identity-badges {
+display: flex;
+flex-wrap: wrap;
+gap: 0.6rem;
+margin-bottom: 2.1rem;
+}
+
+.identity-badge {
+font-family: 'JetBrains Mono', monospace;
+font-size: 0.78rem;
+padding: 0.38rem 0.8rem;
+border-radius: 8px;
+background: rgba(255, 255, 255, 0.04);
+border: 1px solid var(--border-subtle);
+color: #cbd5e1;
+}
+
+.btn-group {
+display: flex;
+flex-wrap: wrap;
+gap: 0.9rem;
+}
+
+.btn-primary {
+display: inline-flex;
+align-items: center;
+gap: 0.55rem;
+padding: 0.88rem 1.55rem;
+border-radius: 12px;
+background: linear-gradient(135deg, #38bdf8, #6366f1);
+color: #fff;
+font-weight: 600;
+font-size: 0.95rem;
+box-shadow: 0 10px 28px -8px rgba(56, 189, 248, 0.55);
+transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-primary:hover {
+transform: translateY(-2px);
+box-shadow: 0 14px 32px -6px rgba(56, 189, 248, 0.7);
+}
+
+.btn-secondary {
+display: inline-flex;
+align-items: center;
+gap: 0.55rem;
+padding: 0.88rem 1.45rem;
+border-radius: 12px;
+background: rgba(255, 255, 255, 0.04);
+border: 1px solid var(--border-subtle);
+color: var(--text-main);
+font-weight: 600;
+font-size: 0.95rem;
+transition: all 0.2s ease;
+}
+
+.btn-secondary:hover {
+border-color: var(--accent-cyan);
+background: rgba(56, 189, 248, 0.08);
+}
+
+/* Hero Visual Frame */
+.hero-card {
+position: relative;
+background: var(--bg-card);
+border: 1px solid var(--border-subtle);
+border-radius: 24px;
+padding: 1rem;
+box-shadow: 0 25px 60px -15px rgba(0, 0, 0, 0.7);
+}
+
+.hero-img-wrap {
+position: relative;
+border-radius: 16px;
+overflow: hidden;
+aspect-ratio: 4 / 5;
+background: linear-gradient(145deg, #111827, #1e293b);
+}
+
+.hero-img-wrap img {
+width: 100%;
+height: 100%;
+object-fit: cover;
+object-position: center top;
+}
+
+.img-fallback {
+display: flex;
+flex-direction: column;
+align-items: center;
+justify-content: center;
+height: 100%;
+padding: 2rem;
+text-align: center;
+color: var(--text-muted);
+font-size: 0.9rem;
+}
+
+.hero-metrics {
+display: grid;
+grid-template-columns: repeat(2, 1fr);
+gap: 0.75rem;
+margin-top: 0.95rem;
+}
+
+.metric-box {
+background: rgba(255, 255, 255, 0.03);
+border: 1px solid var(--border-subtle);
+border-radius: 12px;
+padding: 0.75rem 0.9rem;
+}
+
+.metric-val {
+font-family: 'Space Grotesk', sans-serif;
+font-weight: 700;
+font-size: 1.05rem;
+color: var(--text-main);
+}
+
+.metric-lbl {
+font-size: 0.76rem;
+color: var(--text-muted);
+}
+
+/* Vision Cards (Text 01) */
+.vision-grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(255px, 1fr));
+gap: 1.35rem;
+}
+
+.card {
+background: var(--bg-card);
+border: 1px solid var(--border-subtle);
+border-radius: 18px;
+padding: 1.65rem;
+transition: transform 0.25s ease, border-color 0.25s ease, background 0.25s ease;
+}
+
+.card:hover {
+transform: translateY(-4px);
+border-color: var(--border-highlight);
+background: var(--bg-card-hover);
+}
+
+.card-icon {
+width: 44px;
+height: 44px;
+border-radius: 12px;
+display: flex;
+align-items: center;
+justify-content: center;
+font-size: 1.25rem;
+background: rgba(56, 189, 248, 0.12);
+border: 1px solid rgba(56, 189, 248, 0.25);
+margin-bottom: 1.1rem;
+}
+
+.card h3 {
+font-size: 1.18rem;
+margin-bottom: 0.65rem;
+}
+
+.card p {
+color: var(--text-muted);
+font-size: 0.94rem;
+}
+
+/* Origin Story Section (Text 02) */
+.origin-layout {
+display: grid;
+grid-template-columns: 0.88fr 1.12fr;
+gap: 2.8rem;
+align-items: start;
+}
+
+.origin-photo-card {
+background: var(--bg-card);
+border: 1px solid var(--border-subtle);
+border-radius: 22px;
+padding: 1rem;
+position: sticky;
+top: 96px;
+}
+
+.origin-photo-wrap {
+border-radius: 14px;
+overflow: hidden;
+aspect-ratio: 4 / 5;
+background: #111827;
+}
+
+.origin-photo-wrap img {
+width: 100%;
+height: 100%;
+object-fit: cover;
+}
+
+.origin-quote {
+margin-top: 1rem;
+padding: 0.95rem 1.1rem;
+border-left: 3px solid var(--accent-amber);
+background: rgba(245, 158, 11, 0.06);
+border-radius: 0 12px 12px 0;
+font-size: 0.9rem;
+color: #e2e8f0;
+}
+
+.timeline-steps {
+display: flex;
+flex-direction: column;
+gap: 1.35rem;
+}
+
+.step-card {
+position: relative;
+background: var(--bg-card);
+border: 1px solid var(--border-subtle);
+border-radius: 18px;
+padding: 1.5rem 1.65rem;
+}
+
+.step-header {
+display: flex;
+align-items: center;
+justify-content: space-between;
+gap: 1rem;
+margin-bottom: 0.6rem;
+}
+
+.step-phase {
+font-family: 'JetBrains Mono', monospace;
+font-size: 0.76rem;
+color: var(--accent-amber);
+text-transform: uppercase;
+letter-spacing: 0.08em;
+}
+
+.step-card h3 {
+font-size: 1.18rem;
+margin-bottom: 0.5rem;
+}
+
+.step-card p {
+color: var(--text-muted);
+font-size: 0.95rem;
+}
+
+/* Interactive 2026-2034 Future Thesis (Text 03) */
+.forecast-shell {
+background: linear-gradient(180deg, rgba(15, 23, 42, 0.85), rgba(9, 13, 24, 0.95));
+border: 1px solid var(--border-subtle);
+border-radius: 24px;
+padding: 2rem;
+}
+
+.year-tabs {
+display: flex;
+flex-wrap: wrap;
+gap: 0.55rem;
+margin-bottom: 1.8rem;
+}
+
+.year-btn {
+font-family: 'JetBrains Mono', monospace;
+font-size: 0.88rem;
+font-weight: 600;
+padding: 0.6rem 1.05rem;
+border-radius: 10px;
+border: 1px solid var(--border-subtle);
+background: rgba(255, 255, 255, 0.03);
+color: var(--text-muted);
+cursor: pointer;
+transition: all 0.2s ease;
+}
+
+.year-btn:hover {
+color: var(--text-main);
+border-color: rgba(56, 189, 248, 0.4);
+}
+
+.year-btn.active {
+background: linear-gradient(135deg, #38bdf8, #6366f1);
+color: #ffffff;
+border-color: transparent;
+box-shadow: 0 8px 20px -6px rgba(56, 189, 248, 0.55);
+}
+
+.forecast-display {
+display: grid;
+grid-template-columns: 1.25fr 0.75fr;
+gap: 1.75rem;
+align-items: stretch;
+}
+
+.forecast-main {
+background: rgba(255, 255, 255, 0.025);
+border: 1px solid var(--border-subtle);
+border-radius: 18px;
+padding: 1.75rem;
+}
+
+.forecast-year-badge {
+display: inline-block;
+font-family: 'JetBrains Mono', monospace;
+font-size: 0.8rem;
+color: var(--accent-cyan);
+margin-bottom: 0.5rem;
+}
+
+.forecast-main h3 {
+font-size: 1.45rem;
+margin-bottom: 0.9rem;
+}
+
+.forecast-main p {
+color: #cbd5e1;
+font-size: 1rem;
+line-height: 1.72;
+}
+
+.forecast-why {
+background: rgba(245, 158, 11, 0.05);
+border: 1px solid rgba(245, 158, 11, 0.22);
+border-radius: 18px;
+padding: 1.65rem;
+}
+
+.forecast-why h4 {
+font-family: 'JetBrains Mono', monospace;
+font-size: 0.85rem;
+text-transform: uppercase;
+letter-spacing: 0.08em;
+color: #fbbf24;
+margin-bottom: 1rem;
+}
+
+.why-list {
+list-style: none;
+display: flex;
+flex-direction: column;
+gap: 0.8rem;
+}
+
+.why-list li {
+display: flex;
+align-items: flex-start;
+gap: 0.65rem;
+font-size: 0.93rem;
+color: #e2e8f0;
+}
+
+.why-bullet {
+color: var(--accent-amber);
+font-weight: 700;
+}
+
+.forecast-controls {
+display: flex;
+justify-content: space-between;
+align-items: center;
+margin-top: 1.4rem;
+padding-top: 1.2rem;
+border-top: 1px solid var(--border-subtle);
+flex-wrap: wrap;
+gap: 0.8rem;
+}
+
+.toggle-all-btn {
+background: transparent;
+border: 1px solid var(--border-subtle);
+color: var(--accent-cyan);
+padding: 0.5rem 1rem;
+border-radius: 8px;
+font-family: 'JetBrains Mono', monospace;
+font-size: 0.8rem;
+cursor: pointer;
+}
+
+.toggle-all-btn:hover {
+background: rgba(56, 189, 248, 0.1);
+}
+
+.all-years-grid {
+display: none;
+grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+gap: 1.15rem;
+margin-top: 1.6rem;
+}
+
+.all-years-grid.open {
+display: grid;
+}
+
+/* Multidimensional Execution & Stage Banner */
+.stage-feature {
+display: grid;
+grid-template-columns: 1.05fr 0.95fr;
+gap: 2rem;
+background: var(--bg-card);
+border: 1px solid var(--border-subtle);
+border-radius: 22px;
+padding: 1.35rem;
+margin-bottom: 2.2rem;
+align-items: center;
+}
+
+.stage-img-wrap {
+border-radius: 14px;
+overflow: hidden;
+aspect-ratio: 16 / 11;
+background: #111827;
+}
+
+.stage-img-wrap img {
+width: 100%;
+height: 100%;
+object-fit: cover;
+}
+
+.stage-content {
+padding: 0.5rem 0.8rem;
+}
+
+.stage-content h3 {
+font-size: 1.45rem;
+margin-bottom: 0.75rem;
+}
+
+.stage-content p {
+color: var(--text-muted);
+font-size: 0.96rem;
+margin-bottom: 1.1rem;
+}
+
+.arena-grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+gap: 1.35rem;
+}
+
+.clean-list {
+list-style: none;
+margin-top: 0.85rem;
+display: flex;
+flex-direction: column;
+gap: 0.6rem;
+}
+
+.clean-list li {
+font-size: 0.9rem;
+color: var(--text-muted);
+padding-left: 1.1rem;
+position: relative;
+}
+
+.clean-list li::before {
+content: "▹";
+position: absolute;
+left: 0;
+color: var(--accent-cyan);
+}
+
+/* Credentials & Honors Table-Cards */
+.honors-grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+gap: 1rem;
+}
+
+.honor-item {
+background: rgba(255, 255, 255, 0.025);
+border: 1px solid var(--border-subtle);
+border-radius: 14px;
+padding: 1.15rem 1.25rem;
+}
+
+.honor-item .year-tag {
+font-family: 'JetBrains Mono', monospace;
+font-size: 0.75rem;
+color: var(--accent-amber);
+}
+
+.honor-item h4 {
+font-size: 1rem;
+margin: 0.25rem 0;
+}
+
+.honor-item p {
+font-size: 0.86rem;
+color: var(--text-muted);
+}
+
+/* Contact / Footer */
+.contact-box {
+background: linear-gradient(135deg, rgba(17, 25, 42, 0.92), rgba(30, 41, 59, 0.75));
+border: 1px solid rgba(56, 189, 248, 0.28);
+border-radius: 26px;
+padding: 3rem 2.2rem;
+text-align: center;
+}
+
+.contact-links {
+display: flex;
+flex-wrap: wrap;
+justify-content: center;
+gap: 1rem;
+margin-top: 2rem;
+}
+
+.social-links {
+display: flex;
+flex-wrap: wrap;
+justify-content: center;
+gap: 0.75rem;
+margin-top: 1.25rem;
+}
+
+.social-link {
+display: inline-flex;
+align-items: center;
+gap: 0.45rem;
+padding: 0.6rem 0.95rem;
+border: 1px solid var(--border-subtle);
+border-radius: 999px;
+color: var(--text-muted);
+font-size: 0.88rem;
+transition: all 0.25s ease;
+background: rgba(255, 255, 255, 0.025);
+}
+
+.social-link:hover {
+color: var(--text-main);
+border-color: var(--border-highlight);
+background: rgba(56, 189, 248, 0.10);
+transform: translateY(-2px);
+}
+
+footer {
+padding: 2.2rem 0;
+text-align: center;
+font-size: 0.86rem;
+color: var(--text-muted);
+}
+
+/* Responsive */
+@media (max-width: 920px) {
+.hero-grid,
+.origin-layout,
+.forecast-display,
+.stage-feature {
+grid-template-columns: 1fr;
+}
+
+.origin-photo-card {
+position: static;
+max-width: 440px;
+}
+
+.hero-card {
+max-width: 440px;
+}
+}
+
+@media (max-width: 760px) {
+.menu-toggle {
+display: block;
+}
+
+.nav-links {
+display: none;
+position: absolute;
+top: 72px;
+left: 0;
+right: 0;
+flex-direction: column;
+background: rgba(6, 9, 17, 0.97);
+padding: 1.5rem;
+border-bottom: 1px solid var(--border-subtle);
+}
+
+.nav-links.open {
+display: flex;
+}
+
+section {
+padding: 4rem 0;
+}
+}
+</style>
+</head>
+<body>
+<div class="grid-bg"></div>
+
+<!-- Navigation -->
+<header>
+<div class="container nav-bar">
+<a href="#top" class="brand-logo">
+<span class="brand-dot"></span>
+<span>TAMIM AL SHAHID</span>
+</a>
+<button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">☰</button>
+<nav class="nav-links" id="navLinks">
+<a href="#vision">Vision</a>
+<a href="#origin">Origin Arc</a>
+<a href="#future-2034">2026–2034 Thesis</a>
+<a href="#arena">Leadership & Arena</a>
+<a href="#honors">Honors</a>
+<a href="#contact" class="nav-cta">Connect</a>
+</nav>
+</div>
+</header>
+
+<main id="top">
+<!-- HERO SECTION -->
+<section class="hero">
+<div class="container hero-grid">
+<div>
+<div class="status-pill">
+<span>●</span> Dhaka City Lead @ Build Club • BBA Marketing, University of Dhaka
+</div>
+<h1>
+Building <span class="gradient-text">AI-Enabled Careers</span>, Self-Sufficient Communities & Practical Systems.
+</h1>
+<p class="hero-lead">
+I am Tamim Al Shahid — a creator, builder, event leader, and fourth-year Marketing undergraduate at the University of Dhaka. My mission is to master applied AI, save human time, solve real-world problems, and empower young people across Dhaka and Bangladesh to build independent futures.
+</p>
+
+<div class="identity-badges">
+<span class="identity-badge">Creator & Builder</span>
+<span class="identity-badge">AI Community Leader</span>
+<span class="identity-badge">Event & Sports Captain</span>
+<span class="identity-badge">Stage Vocalist</span>
+</div>
+
+<div class="btn-group">
+<a href="#future-2034" class="btn-primary">Explore 2026–2034 AI Thesis →</a>
+<a href="Tamim_Al_Shahid_Detailed_CV.pdf" target="_blank" rel="noopener" class="btn-secondary">Download Detailed CV (PDF)</a>
+</div>
+</div>
+
+<!-- Hero Portrait Card -->
+<div class="hero-card">
+<div class="hero-img-wrap">
+<img
+src="IMG-20261214-WA0013.jpg"
+alt="Tamim Al Shahid Portrait"
+onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+/>
+<div class="img-fallback" style="display:none;">
+<strong>TAMIM AL SHAHID</strong>
+<span>Place <code>IMG-20261214-WA0013.jpg</code> in repository root</span>
+</div>
+</div>
+<div class="hero-metrics">
+<div class="metric-box">
+<div class="metric-val">Build Club</div>
+<div class="metric-lbl">Dhaka City Lead (Global AI Community)</div>
+</div>
+<div class="metric-box">
+<div class="metric-val">Univ. of Dhaka</div>
+<div class="metric-lbl">BBA in Marketing (4th Year)</div>
+</div>
+<div class="metric-box">
+<div class="metric-val">2× Best Player</div>
+<div class="metric-lbl">DU Marketing Basketball Captain</div>
+</div>
+<div class="metric-box">
+<div class="metric-val">GPA 5.00 × 2</div>
+<div class="metric-lbl">Cadet College Foundation (SSC & HSC)</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- SECTION 1: VISION & IDENTITY (TEXT 01) -->
+<section id="vision">
+<div class="container">
+<span class="section-tag">01 // Cognitive Direction</span>
+<h2 class="section-title">Not Learning AI for Myself Alone — <span class="gradient-text">Building an Ecosystem</span></h2>
+<p class="section-subtitle">
+Time is our highest-leverage resource. My goal is to unite deep AI fluency, marketing communication, and disciplined leadership so students, creators, and businesses can work smarter and build lasting value.
+</p>
+
+<div class="vision-grid">
+<article class="card">
+<div class="card-icon">⚡</div>
+<h3>Time Liberation & Workflows</h3>
+<p>
+Teaching students, professionals, and business owners how practical AI tools (from Google NotebookLM to modern LLMs) save hours in research, daily study, and operations.
+</p>
+</article>
+
+<article class="card">
+<div class="card-icon">🌐</div>
+<h3>Bangladesh AI Community</h3>
+<p>
+Growing an active, self-sufficient AI learning network in Dhaka and across Bangladesh where ambitious peers learn together, run workshops, and launch independent careers.
+</p>
+</article>
+
+<article class="card">
+<div class="card-icon">📈</div>
+<h3>Content & Applied Marketing</h3>
+<p>
+Combining academic rigor in Marketing at the University of Dhaka with persuasive one-to-one and stage communication to turn strong ideas into adopted solutions.
+</p>
+</article>
+
+<article class="card">
+<div class="card-icon">🚀</div>
+<h3>Scalable AI Applications</h3>
+<p>
+Exploring lean business models today while preparing to architect large-scale, practical AI applications that solve real local problems and create new economic opportunities.
+</p>
+</article>
+</div>
+</div>
+</section>
+
+<!-- SECTION 2: ORIGIN ARC & TURNING POINTS (TEXT 02) -->
+<section id="origin">
+<div class="container">
+<span class="section-tag">02 // Systemic Evolution</span>
+<h2 class="section-title">Built Through Setbacks, Discipline & <span class="gradient-text">16-Hour Focus</span></h2>
+<p class="section-subtitle">
+Direction is rarely linear. Every difficult phase — from early academic struggle and twice falling short at ISSB to cracking the University of Dhaka — shaped how I take ownership today.
+</p>
+
+<div class="origin-layout">
+<div class="origin-photo-card">
+<div class="origin-photo-wrap">
+<img
+src="IMG-20261214-WA0016.jpg"
+alt="Tamim Al Shahid looking toward the horizon"
+onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+/>
+<div class="img-fallback" style="display:none;">
+<strong>ORIGIN & HORIZON</strong>
+<span>Place <code>IMG-20261214-WA0016.jpg</code> in repository root</span>
+</div>
+</div>
+<blockquote class="origin-quote">
+"My life has gone through difficult phases, and I accept responsibility for my part in them. What defines me is recovering, recalibrating, and moving forward with sharper intent."
+</blockquote>
+</div>
+
+<div class="timeline-steps">
+<div class="step-card">
+<div class="step-header">
+<span class="step-phase">Phase 01 • Foundation</span>
+</div>
+<h3>From Unfocused Student to Cadet College Discipline</h3>
+<p>
+Until Class Five, I had little interest in academics. After failing my first attempt at private cadet college admission, I committed for another year and succeeded. Cadet college became my structural backbone — instilling discipline, house leadership, responsibility, and teamwork.
+</p>
+</div>
+
+<div class="step-card">
+<div class="step-header">
+<span class="step-phase">Phase 02 • The Crucible</span>
+</div>
+<h3>A Seven-Year Military Dream & Twice Facing ISSB Failure</h3>
+<p>
+Throughout cadet college, my singular dream was becoming a commissioned officer in the Armed Forces. I appeared for the ISSB examination twice and failed both times. Losing a dream nurtured for nearly seven years left me feeling lost and directionless right after HSC.
+</p>
+</div>
+
+<div class="step-card">
+<div class="step-header">
+<span class="step-phase">Phase 03 • Extreme Recalibration</span>
+</div>
+<h3>16 Hours a Day: Earning Admission to the University of Dhaka</h3>
+<p>
+With most of the admission season nearly gone, I locked into studying almost sixteen hours a day during the final month. That sprint unlocked offers at Rajshahi University, Chittagong University, the integrated GST system, and ultimately my turning point — Marketing at the University of Dhaka.
+</p>
+</div>
+
+<div class="step-card">
+<div class="step-header">
+<span class="step-phase">Phase 04 • The Convergence</span>
+</div>
+<h3>Discovering Applied AI as a Force Multiplier</h3>
+<p>
+At DU, I searched for a way to connect my leadership, business curiosity, and creativity into a meaningful profession. Exploring ChatGPT, Claude, Gemini, DeepSeek, and Canva revealed AI not just as a shortcut, but as an engine for research, automation, entrepreneurship, and community impact.
+</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- SECTION 3: 2026–2034 NEXT GENERATION THESIS (TEXT 03) -->
+<section id="future-2034">
+<div class="container">
+<span class="section-tag">03 // Brand Future Roadmap</span>
+<h2 class="section-title">What I Think About the Next Generation <span class="gradient-text">(2026–2034)</span></h2>
+<p class="section-subtitle">
+An interactive nine-year perspective on how artificial intelligence will reshape education, freelancing, local Bengali solutions, lean startups, and human leadership. Select any year below to inspect the shift.
+</p>
+
+<div class="forecast-shell">
+<div class="year-tabs" id="yearTabs" role="tablist"></div>
+
+<div class="forecast-display" id="forecastCard">
+<div class="forecast-main">
+<span class="forecast-year-badge" id="fcBadge">YEAR 2026 // EARLY ADVANTAGE</span>
+<h3 id="fcTitle">AI Enters Everyday Study & Business Workflows</h3>
+<p id="fcBody"></p>
+</div>
+<div class="forecast-why">
+<h4>Systemic Drivers (Why)</h4>
+<ul class="why-list" id="fcWhy"></ul>
+</div>
+</div>
+
+<div class="forecast-controls">
+<span class="font-mono" style="font-size:0.8rem; color:var(--text-muted);" id="fcProgress">Timeline Step 1 of 9</span>
+<button class="toggle-all-btn" id="toggleAllBtn">View Full 2026–2034 Matrix ▾</button>
+</div>
+
+<div class="all-years-grid" id="allYearsGrid"></div>
+</div>
+</div>
+</section>
+
+<!-- SECTION 4: MULTIDIMENSIONAL ARENA (CV + STAGE PHOTO) -->
+<section id="arena">
+<div class="container">
+<span class="section-tag">04 // Execution Proof</span>
+<h2 class="section-title">Where Strategy Meets the <span class="gradient-text">Court, Stage & Community</span></h2>
+<p class="section-subtitle">
+Leadership is built in real arenas — organizing AI sessions, captaining championship basketball teams, training in the boxing ring, and commanding live cultural stages.
+</p>
+
+<!-- Stage Performance Highlight -->
+<div class="stage-feature">
+<div class="stage-img-wrap">
+<img
+src="IMG-20261214-WA0012.jpg"
+alt="Tamim Al Shahid performing live on stage at Department of Marketing, University of Dhaka Golden Jubilee"
+onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+/>
+<div class="img-fallback" style="display:none;">
+<strong>LIVE STAGE & CULTURAL LEADERSHIP</strong>
+<span>Place <code>IMG-20261214-WA0012.jpg</code> in repository root</span>
+</div>
+</div>
+<div class="stage-content">
+<span class="section-tag" style="margin-bottom:0.7rem;">Voice, Stage & Cultural Direction</span>
+<h3>Performer & Program Organizer Since Class Six</h3>
+<p>
+Trained in the foundation of singing by my mother from childhood, I have performed across college competitions, band concerts with <strong>Suktara</strong>, and major University of Dhaka orientation and Marketing Department stages — while also directing full musical and instrumental program flows behind the scenes.
+</p>
+<div class="identity-badges" style="margin-bottom:0;">
+<span class="identity-badge">Best Singer Awardee</span>
+<span class="identity-badge">Band Suktara</span>
+<span class="identity-badge">FPS Music Wing Organizer</span>
+</div>
+</div>
+</div>
+
+<!-- 4 Execution Pillars -->
+<div class="arena-grid">
+<div class="card">
+<div class="card-icon">🤖</div>
+<h3>AI & Tech Community</h3>
+<ul class="clean-list">
+<li><strong>Dhaka City Lead, Build Club:</strong> Leading local chapter activities for a global AI learning network.</li>
+<li><strong>Practical AI Workshop Host:</strong> Organized hands-on sessions on Google NotebookLM, business operations, and startup workflows.</li>
+<li><strong>The AI Upgrade:</strong> Pitched an AI-powered business workflow concept for entrepreneurs.</li>
+</ul>
+</div>
+
+<div class="card">
+<div class="card-icon">🏀</div>
+<h3>Sports Captaincy & Boxing</h3>
+<ul class="clean-list">
+<li><strong>Basketball Captain:</strong> Current Captain of the DU Marketing Department Basketball Team & 2× Carnival Team Captain.</li>
+<li><strong>Boxing Discipline:</strong> Trained 3 years in college (inter-college competitor) and actively back in boxing training.</li>
+<li><strong>Event Management:</strong> Led DU Sports Carnival basketball (2023–24), Marketing Sports Carnival (2024–25) & Batch 29 Badminton Tournament.</li>
+</ul>
+</div>
+
+<div class="card">
+<div class="card-icon">🎙️</div>
+<h3>Fitness & Motivational Content</h3>
+<ul class="clean-list">
+<li><strong>Discipline & Performance:</strong> Creates accessible content on workouts, running, fat loss, physical resilience, and work ethic.</li>
+<li><strong>One-to-One & Public Speaking:</strong> Known for clear task delegation, team coordination, and grounded motivational talks.</li>
+<li><strong>House Leadership:</strong> Former leader of cultural, indoor, and basketball teams for Shah Amanat House.</li>
+</ul>
+</div>
+
+<div class="card">
+<div class="card-icon">🎮</div>
+<h3>Brand Strategy & Competitive Gaming</h3>
+<ul class="clean-list">
+<li><strong>DU Mark Creative Competition:</strong> Earned 4th Place developing an original brand name, product concept, and motto.</li>
+<li><strong>Tier-1 Esports Competitor:</strong> Earned prize money and a Tier-1 PUBG tournament certificate through structured clan play.</li>
+<li><strong>Strategic Roots:</strong> Lifelong engagement with tactical and competitive environments including eFootball/PES.</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<!-- SECTION 5: AWARDS, CREDENTIALS & EDUCATION -->
+<section id="honors">
+<div class="container">
+<span class="section-tag">05 // Track Record</span>
+<h2 class="section-title">Selected Honors & <span class="gradient-text">Credentials</span></h2>
+<p class="section-subtitle">
+Consistent execution across academics, athletics, creative branding, and AI community leadership.
+</p>
+
+<div class="honors-grid">
+<div class="honor-item">
+<span class="year-tag">UNIVERSITY OF DHAKA</span>
+<h4>2× Best Player, Champion & Runner-Up</h4>
+<p>Marketing Department Sports Carnival athletic honors & team captaincy.</p>
+</div>
+
+<div class="honor-item">
+<span class="year-tag">BUILD CLUB GLOBAL</span>
+<h4>AI Learning & City Lead Credentials</h4>
+<p>Certified through campus.buildclub.ai; leading Dhaka AI learning initiatives.</p>
+</div>
+
+<div class="honor-item">
+<span class="year-tag">CREATIVE BRANDING</span>
+<h4>4th Place — DU Mark Competition</h4>
+<p>Recognized for end-to-end brand naming, product concept, and positioning motto.</p>
+</div>
+
+<div class="honor-item">
+<span class="year-tag">ACADEMIC EXCELLENCE</span>
+<h4>BBA Marketing (Expected 2027)</h4>
+<p>University of Dhaka • SSC GPA 5.00 & HSC GPA 5.00 (Business Studies).</p>
+</div>
+
+<div class="honor-item">
+<span class="year-tag">CADET ATHLETICS</span>
+<h4>Basketball Champion (2017, 2021)</h4>
+<p>Also Best Shot Put Thrower (2021), Cross Country Top-10 Medalist (2019) & Best Indoor Player (2017).</p>
+</div>
+
+<div class="honor-item">
+<span class="year-tag">STORYTELLING & STAGE</span>
+<h4>Best Singer & Upazila Storyteller</h4>
+<p>College cultural Best Singer awardee & Marks All Rounder Storytelling honor (2013).</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- SECTION 6: CONNECT -->
+<section id="contact" style="border-bottom: none;">
+<div class="container">
+<div class="contact-box">
+<span class="section-tag">06 // Initiate Collaboration</span>
+<h2 class="section-title">Let’s Build Meaningful AI Communities & Ventures</h2>
+<p style="color:var(--text-muted); max-width:600px; margin:0 auto;">
+Available for AI community partnerships, practical workshops, event leadership, marketing collaborations, and ambitious builder conversations in Dhaka and beyond.
+</p>
+
+<div class="contact-links">
+<a href="mailto:tamimkhan1636@gmail.com" class="btn-primary">✉ tamimkhan1636@gmail.com</a>
+<a href="tel:+8801700820520" class="btn-secondary">☎ +880 1700-820520</a>
+<a href="https://wa.me/8801700820520" target="_blank" rel="noopener" class="btn-secondary">💬 WhatsApp Direct</a>
+<a href="Tamim_Al_Shahid_Detailed_CV.pdf" target="_blank" rel="noopener" class="btn-secondary">📄 Full CV (PDF)</a>
+</div>
+
+<div class="social-links" aria-label="Social media profiles">
+<a href="https://www.facebook.com/share/1Fk7JSZCvT/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Facebook profile">Facebook ↗</a>
+<a href="https://www.instagram.com/tamimalshahid_36" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Instagram profile">Instagram ↗</a>
+<a href="https://www.linkedin.com/in/tamim-al-shahid-093a6a3b2" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn profile">LinkedIn ↗</a>
+<a href="https://x.com/tamimison4real" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="X profile">X / Twitter ↗</a>
+</div>
+</div>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="container">
+<p>© <span id="yearNow"></span> Tamim Al Shahid • Dhaka, Bangladesh • Systemic Brand Future Architecture</p>
+</div>
+</footer>
+
+<!-- Interactive Scripts -->
+<script>
+// Mobile Menu Toggle
+const menuToggle = document.getElementById('menuToggle');
+const navLinks = document.getElementById('navLinks');
+menuToggle.addEventListener('click', () => {
+navLinks.classList.toggle('open');
+});
+navLinks.querySelectorAll('a').forEach(link => {
+link.addEventListener('click', () => navLinks.classList.remove('open'));
+});
+
+// Dynamic Copyright Year
+document.getElementById('yearNow').textContent = new Date().getFullYear();
+
+// 2026–2034 Future Thesis Dataset (Exact synthesis of Client Text 03)
+const forecastData = [
+{
+year: "2026",
+phase: "EARLY ADVANTAGE",
+title: "AI Becomes a Normal Part of Study & Business Efficiency",
+body: "AI steadily integrates into everyday life. Students rely on it for study, research, content creation, and small projects, while businesses adopt AI workflows to save time and simplify operations. Those who learn how to direct AI properly gain a decisive early advantage.",
+why: [
+"AI tools are becoming significantly easier to use.",
+"Young people are adopting and learning them rapidly.",
+"Businesses actively seek ways to reduce operational time and cost."
+ ]
+},
+{
+year: "2027",
+phase: "SKILL OVER GRADES",
+title: "Student Micro-Ventures & Proof-of-Work Hiring",
+body: "More students begin launching small projects and online businesses powered by AI. Learning shifts heavily toward online communities, workshops, and practical cohorts — and companies prioritize people who can actually build and execute, not just hold strong academic transcripts.",
+why: [
+"AI lowers the capital required to start a project or business.",
+"Students have direct access to powerful free toolsets.",
+"Practical execution skills outweigh theoretical credentials alone."
+ ]
+},
+{
+year: "2028",
+phase: "GLOBAL DIFFERENTIATION",
+title: "Routine Freelancing Compresses; Specialized Value Rises",
+body: "Remote work and freelancing grow fiercely competitive. Basic writing, generic design, and data-entry roles become harder to sustain because AI handles routine tasks effortlessly. Professionals must sharpen higher-order skills, master AI orchestration, and prove distinct personal value.",
+why: [
+"Talent from every country is competing in the same digital market.",
+"AI reliably automates entry-level repetitive tasks.",
+"Clients invest in specialists who bring strategy and unique judgment."
+ ]
+},
+{
+year: "2029",
+phase: "LOCAL BENGALI AI",
+title: "Sectoral Adoption & Bengali-First Problem Solving",
+body: "AI expands across healthcare, education, agriculture, banking, and customer service. In Bangladesh, builders increasingly create localized AI tools tailored to domestic challenges and Bengali speakers — though older generations may face friction adapting to the pace of change.",
+why: [
+"Unsolved local problems unlock fresh entrepreneurial markets.",
+"Models achieve much stronger fluency in Bengali language and context.",
+"Institutions adopt AI to modernize service delivery."
+ ]
+},
+{
+year: "2030",
+phase: "HUMAN-AI CO-WORKING",
+title: "Daily Human–AI Collaboration & Continuous Learning",
+body: "Working alongside AI becomes standard daily practice across research, marketing, planning, client communication, and office operations. Continuous upskilling turns into a permanent habit as workplace workflows evolve year after year.",
+why: [
+"AI systems become capable of multi-step, complex execution.",
+"Organizations demand faster turnarounds and higher-quality output.",
+"Technological cycles continue accelerating."
+ ]
+},
+{
+year: "2031",
+phase: "LEAN TEAMS & TRUST",
+title: "Small AI-Powered Teams & The Ethics of Digital Trust",
+body: "Launching a company becomes leaner than ever — a solo founder or small crew can deliver the output once requiring a large department. Simultaneously, customers scrutinize trust, data privacy, and whether brands deploy AI transparently and honestly.",
+why: [
+"AI dramatically reduces headcount overhead at the startup stage.",
+"Consumers grow protective of their personal data footprint.",
+"Long-term loyalty flows to honest, accountable businesses."
+ ]
+},
+{
+year: "2032",
+phase: "PERSONALIZED LEARNING",
+title: "Adaptive AI Tutors Paired With Irreplaceable Human Mentors",
+body: "Education becomes deeply personalized as students learn with AI tutors that adapt explanations to each learner's exact pace. Yet human teachers remain vital — because motivation, discipline, accountability, and genuine care cannot be automated.",
+why: [
+"AI can reframe the same concept in limitless ways.",
+"Every student absorbs and masters material at a different speed.",
+"Technology cannot replace human empathy and mentorship."
+ ]
+},
+{
+year: "2033",
+phase: "BORDERLESS CAREERS",
+title: "Civic AI Infrastructure & Global Work From Bangladesh",
+body: "AI integrates into public services, transport, banking, and urban systems, accelerating service speed while raising important questions around equal access. Meanwhile, far more young Bangladeshis build full-time careers with international companies without leaving home.",
+why: [
+"Public and financial infrastructure becomes overwhelmingly digital.",
+"Growing cities require smarter coordination for traffic and utilities.",
+"Global employers operate seamlessly with distributed talent."
+ ]
+},
+{
+year: "2034",
+phase: "THE HUMAN EDGE",
+title: "AI as Ubiquitous as the Internet — Human Judgment Wins",
+body: "By 2034, AI feels as natural as smartphones or the internet. Those who thrive most will not simply be people who understand technology — they will combine AI fluency with creativity, communication, leadership, and sound judgment to solve local problems and collaborate globally.",
+why: [
+"AI becomes foundational infrastructure across nearly every field.",
+"Core human qualities become the ultimate differentiator.",
+"Quality of education and access shapes who captures AI's upside."
+ ]
+}
+];
+
+const yearTabsEl = document.getElementById('yearTabs');
+const fcBadge = document.getElementById('fcBadge');
+const fcTitle = document.getElementById('fcTitle');
+const fcBody = document.getElementById('fcBody');
+const fcWhy = document.getElementById('fcWhy');
+const fcProgress = document.getElementById('fcProgress');
+const allYearsGrid = document.getElementById('allYearsGrid');
+const toggleAllBtn = document.getElementById('toggleAllBtn');
+
+function selectYear(index) {
+const item = forecastData[index];
+document.querySelectorAll('.year-btn').forEach((btn, idx) => {
+btn.classList.toggle('active', idx === index);
+});
+fcBadge.textContent = `YEAR ${item.year} // ${item.phase}`;
+fcTitle.textContent = item.title;
+fcBody.textContent = item.body;
+fcWhy.innerHTML = item.why
+.map(reason => `<li><span class="why-bullet">→</span><span>${reason}</span></li>`)
+.join('');
+fcProgress.textContent = `Timeline Step ${index + 1} of ${forecastData.length} (${item.year})`;
+}
+
+// Render Tabs & Full Matrix Cards
+forecastData.forEach((item, idx) => {
+const btn = document.createElement('button');
+btn.className = 'year-btn' + (idx === 0 ? ' active' : '');
+btn.textContent = item.year;
+btn.type = 'button';
+btn.addEventListener('click', () => selectYear(idx));
+yearTabsEl.appendChild(btn);
+
+const matrixCard = document.createElement('div');
+matrixCard.className = 'card';
+matrixCard.innerHTML = `<span class="font-mono" style="font-size:0.76rem; color:var(--accent-cyan);">${item.year} • ${item.phase}</span> <h3 style="margin-top:0.35rem;">${item.title}</h3>
+<p style="margin-bottom:0.85rem;">${item.body}</p> <div style="border-top:1px solid var(--border-subtle); padding-top:0.75rem;"> <strong class="font-mono" style="font-size:0.74rem; color:var(--accent-amber);">WHY:</strong> <ul class="clean-list" style="margin-top:0.4rem;"> ${item.why.map(w => `<li>${w}</li>`).join('')} </ul> </div>`;
+allYearsGrid.appendChild(matrixCard);
+});
+
+toggleAllBtn.addEventListener('click', () => {
+const isOpen = allYearsGrid.classList.toggle('open');
+toggleAllBtn.textContent = isOpen
+? 'Hide Full 2026–2034 Matrix ▴'
+: 'View Full 2026–2034 Matrix ▾';
+});
+
+// Initialize with 2026
+selectYear(0);
+</script>
+</body>
+</html>
